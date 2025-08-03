@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZENPOS - Modern Point of Sale System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav id="navbar">
+    <div class="logo">
+
+      <img src="sx4.png" alt="ZENPOS Logo" style="width: 28px; height: 28px;">
+      <!-- <span style="color: aliceblue;  margin-right:-10px;" >ZEN</span><span style="color: aqua;">POS</span> -->
+      <span id ="zenpos">ZENPOS</span>
+    </div>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+    </div>
+  </nav>
+
+  <header id="home">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="header-content">
+      <h1 id>Where Efficiency Meets Serenity</h1>
+      <p>The Zen Way to Run Your Business - Streamline Operations, Elevate Sales, and Stay in Flow</p>
+      <a href="demo.html" class="cta">Request a Free Demo</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="why-vertex">
+      <div class="container">
+        <h2>Why ZENPOS?</h2>
+        <p>ZenPOS was crafted for clarity and power—giving you everything you need to thrive, without the chaos.</p>
+        <div class="grid">
+          <div class="card"><div class="card-icon">💡</div><h3>Intuitive Interface</h3><p>A clean, intuitive design—so your staff learns fast, your customers check out faster, and everyone stays zen.</p></div>
+          <div class="card"><div class="card-icon">📊</div><h3>Powerful Analytics</h3><p>Real-time reports at your fingertips—so you can move with clarity, not guesswork. ZenPOS: Data meets intuition.</p></div>
+          <div class="card"><div class="card-icon">🛡️</div><h3>Scalable & Secure</h3><p>From your first sale to your hundredth location—grow effortlessly with ZenPOS. Secure, cloud-powered, and always in flow.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2>Core Features</h2>
+        <p>Reimagine every part of your business—from front-counter to back-office—with tools designed for flow, not friction.</p>
+        <div class="grid">
+          <div class="card"><div class="card-icon">📦</div><h3>Inventory Management</h3><p>Stay effortlessly stocked—real-time tracking, smart reorders, and supplier harmony, all in one Zen flow.</p></div>
+          <div class="card"><div class="card-icon">💳</div><h3>Seamless Payments</h3><p>Payment peace of mind—accept cards, mobile wallets, and contactless with our secure, all-in-one system. Smooth transactions, zero stress</p></div>
+          <div class="card"><div class="card-icon">❤️</div><h3>Customer Loyalty</h3><p>Turn Transactions into Relationships—Remember Every Customer, Reward Every Loyalty, and Grow with Grace.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+          <h2>Simple, Transparent Pricing</h2>
+          <p>Simple Plans, Zero Surprises—Pick What Fits, Grow with Confidence</p>
+          <div class="grid">
+            <div class="card pricing-card">
+              <h3>Starter</h3>
+              <div class="price">$49<span>/mo</span></div>
+              <p>Perfect for new businesses and single locations.</p>
+              <ul>
+                <li>Core POS Functionality</li>
+                <li>Inventory Management</li>
+                <li>Sales Reporting</li>
+                <li>Email Support</li>
+              </ul>
+              <a href="payment.html?plan=starter" class="cta">Choose Plan</a>
+            </div>
+            <div class="card pricing-card" style="transform: scale(1.05); border: 2px solid var(--primary-color);">
+              <h3>Pro</h3>
+              <div class="price">$99<span>/mo</span></div>
+              <p>For growing businesses that need more power.</p>
+              <ul>
+                <li>Everything in Starter, plus:</li>
+                <li>Advanced Analytics</li>
+                <li>Customer Loyalty Program</li>
+                <li>E-commerce Integration</li>
+                <li>Priority Phone Support</li>
+              </ul>
+              <a href="payment.html?plan=pro" class="cta">Choose Plan</a>
+            </div>
+            <div class="card pricing-card">
+              <h3>Enterprise</h3>
+              <div class="price">Custom</div>
+              <p>Tailored solutions for multi-location brands.</p>
+              <ul>
+                <li>Everything in Pro, plus:</li>
+                <li>Multi-Location Management</li>
+                <li>Dedicated Account Manager</li>
+                <li>Custom API Access</li>
+                <li>On-site Training</li>
+              </ul>
+              <a href="#contact" class="cta" >Contact Sales</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Ready to Grow—Effortlessly? Let ZenPOS Be Your Guide.</h2>
+        <p>Questions? Curious? We'll Guide You to Your Perfect Fit—Serenely.
+Let’s chat about your business. No pressure, just possibilities</p>
+        <form action="#" class="grid" style="gap:1rem;">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Tell us about your business..." rows="6" required></textarea>
+          <button type="submit" class="cta">Request Info</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <p>© 2025 ZENPOS. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Your Purchase - ZENPOS</title>
+  <link rel="stylesheet" href="paymentstyle.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <a href="index.html" class="logo">
+      <img src="sx4.png" alt="ZENPOS Logo" class="logo-img">
+      <span>ZENPOS</span>
+    </a>
+    <button id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+    <h1>Secure Checkout</h1>
+    <p>You're just a few steps away from upgrading your business. Complete your purchase below.</p>
+  </header>
+
+  <main class="payment-container">
+    <section class="payment-form">
+      <h2>Billing Information</h2>
+      <form id="checkout-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com">
+          <div class="error-message"></div>
+        </div>
+        <div class="form-group">
+          <label for="card-number">Card Details</label>
+          <input type="text" id="card-number" name="card-number" required placeholder="0000 0000 0000 0000" pattern="\d{4} \d{4} \d{4} \d{4}">
+          <div class="error-message"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="expiry-date">Expiry Date</label>
+            <input type="text" id="expiry-date" name="expiry-date" required placeholder="MM / YY" pattern="\d{2} / \d{2}">
+            <div class="error-message"></div>
+          </div>
+          <div class="form-group">
+            <label for="cvc">CVC</label>
+            <input type="text" id="cvc" name="cvc" required placeholder="123" pattern="\d{3,4}">
+            <div class="error-message"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="name-on-card">Name on Card</label>
+          <input type="text" id="name-on-card" name="name-on-card" required placeholder="Full Name">
+          <div class="error-message"></div>
+        </div>
+        <div class="form-group">
+          <label for="country">Country or Region</label>
+          <select id="country" name="country" required>
+            <option value="">Select a country</option>
+            <option value="USA">United States</option>
+            <option value="CAN">Canada</option>
+            <option value="GBR">United Kingdom</option>
+            <option value="AUS">Australia</option>
+          </select>
+          <div class="error-message"></div>
+        </div>
+        <div class="secure-payment-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            <p>All transactions are secure and encrypted. Your payment information is safe with us.</p>
+        </div>
+        <button type="submit" class="cta">Confirm Payment</button>
+      </form>
+    </section>
+
+    <aside class="order-summary">
+      <h2>Order Summary</h2>
+      <div id="plan-info">
+        
+      </div>
+      <ul class="cost-breakdown">
+        <li><span>Subtotal</span> <span id="subtotal-price">$99.00</span></li>
+        <li><span>Taxes (estimated)</span> <span>$8.17</span></li>
+        <li class="total"><span>Total</span> <span id="total-price">$107.17</span></li>
+      </ul>
+    </aside>
+  </main>
+
+  <script src="paymentscript.js"></script>
+</body>
+</html>
